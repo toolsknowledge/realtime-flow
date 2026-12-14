@@ -1,0 +1,94 @@
+1) create organised project structure
+
+            LinearRegression
+                            data.csv
+                            linear.py
+                            requirements.txt
+
+                            .gitignore
+
+
+
+2) test the above application
+    > python -m venv venv
+    > source venv/bin/activate
+    > pip install -r requirements.txt
+    > uvicorn linear:app --reload
+    > http://127.0.0.1:8000/docs
+
+
+3) create gitrepo
+        repo name : linear-regression-project
+        Choose visibility : private
+
+        Repo : https://github.com/toolsknowledge/linear-regression-project.git
+
+
+4) push code to main branch (imp) (final)
+
+        > git init
+        > git config --global user.name "toolsknowledge"
+        > git config --global user.email "samba.pendela@gmail.com"
+        > git branch --show-current
+                //main
+
+                //master
+        > git branch -M main (create the branch)
+
+        > git add .
+        > git commit -m "appln ready1.0"
+        > git remote add origin https://github.com/toolsknowledge/linear-regression-project.git
+        > git push -u origin main
+
+
+        git switch -c dev       # create and switch to dev branch
+        git push -u origin dev  # push code to dev branch
+        git branch -a           # know the current branch
+
+
+5) add developers to repo
+        
+
+
+6) clone the code
+
+       Satya
+       *****
+       cd Desktop
+       git clone https://github.com/toolsknowledge/linear-regression-project.git linear-dev1
+       cd linear-dev1
+       git switch -c branch1 origin/dev
+       git branch
+
+       Suresh
+       ******
+       cd Desktop
+       git clone https://github.com/toolsknowledge/linear-regression-project.git linear-dev2
+       cd linear-dev2
+       git switch -c branch2 origin/dev
+       git branch
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
